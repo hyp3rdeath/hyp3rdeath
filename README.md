@@ -1,4 +1,4 @@
-<p align="center"> triple times the friends and triple times the fun !
+<p align="center"><a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Bitcount&duration=3000&pause=3000&color=909DC6&width=435&lines=D-O-E-Y+!;love+him+till+the+day+that+you+die!" alt="Typing SVG" /></a>
  <p align="center"><a href="https://hits.sh/github.com/hyp3rdeath/"><img alt="Hits" src="https://hits.sh/github.com/hyp3rdeath.svg?style=for-the-badge&label=critters&color=6FC6D4&labelColor=33276F"/></a>
 <p align="center"><img src="https://github.com/hyp3rdeath/hyp3rdeath/blob/521a034875a1de199f45908d5be376ba5039cf71/IMG_7510.png" width="850">
 
