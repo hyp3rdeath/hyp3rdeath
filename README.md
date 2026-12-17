@@ -8,5 +8,5 @@
 <p align="center"> little guys : <a href="https://github.com/apromisedheaven">⚔︎blade</a> ! <a href="https://github.com/mimisua">𖦹amelia</a> ! <a href="https://github.com/IIhyperlaserII">⏾apollo</a> ! <a href="https://github.com/RickHedonyKinnie?tab=overview&from=2025-12-01&to=2025-12-31">☀︎rick</a>
 <p align="center"> my love <3 : <a href="https://github.com/JollyMatthew">❤︎M</a>
 
-<p align="center"> nominate us for PT's doey trust ... thanks for reading !
+<p align="center"> <a href="https://github.com/pt-everypony">❥pts doey</a>
 <p align="center"> ac : all images found in <a href="https://poppy-playtime.fandom.com/wiki/Doey_the_Doughman">here</a> , top divider image from <a href="https://pin.it/KIki5NqTv">pin</a>
